@@ -18,6 +18,12 @@ Practise RGB-D target localisation, A* detouring and updating the stopping point
 - [Pixel navigation add-on v2 (ZIP)](https://github.com/PolyU-FENG-AI-Robotics-Club/robocon-navigation-lab/releases/download/v1.0.0/Robocon_2027_Pixel_Navigation_Lab_Addon_v2.zip). Install this first for the manual pixel exercises and as a prerequisite for rolling vision.
 - [Rolling vision add-on (ZIP)](https://github.com/PolyU-FENG-AI-Robotics-Club/robocon-navigation-lab/releases/download/v1.0.0/Robocon_2027_Rolling_Vision_Lab_Addon.zip). Use this for the moving recognition exercise.
 
+### Week 3 — AI and navigation assignment
+
+The AI and software tracks work together to generate P1 from a live detection of Box 1. Reuse the Week 2 field and keep P2 and F fixed. Test two Box 1 positions and submit one demo, the code and a short results table per group.
+
+- [Week 3 assignment brief (Word)](https://github.com/PolyU-FENG-AI-Robotics-Club/robocon-navigation-lab/releases/download/v1.0.0/Robocon_2027_Week_3_AI_and_Navigation_Assignment.docx)
+
 Materials for later weeks will be added below in teaching order.
 
 [main-course-zip]: https://github.com/PolyU-FENG-AI-Robotics-Club/robocon-navigation-lab/releases/download/v1.0.0/Robocon_Navigation_Lab_Student_Files.zip

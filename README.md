@@ -26,8 +26,8 @@ The AI and software tracks work together to generate P1 from a live detection of
 
 ### Week 4 — Path planning and dynamic obstacle avoidance
 
-- [Week 4 English assignment and lab guide (Word)](https://github.com/PolyU-FENG-AI-Robotics-Club/robocon-navigation-lab/releases/download/v1.0.0/Robocon_Week4_Planning_Assignment_EN.docx)
-- [Week 4 student code and practice data (ZIP)](https://github.com/PolyU-FENG-AI-Robotics-Club/robocon-navigation-lab/releases/download/v1.0.0/Robocon_Week4_Planners_Student.zip) · Includes the CMU lab and all three exercises. Extract it into your Week 1 course folder as shown on page 2.
+- [Week 4 English assignment and lab guide (Word, v2)](https://github.com/PolyU-FENG-AI-Robotics-Club/robocon-navigation-lab/releases/download/v1.0.0/Robocon_Week4_Planning_Assignment_EN_v2.docx)
+- [Week 4 student code and practice data (ZIP, v2)](https://github.com/PolyU-FENG-AI-Robotics-Club/robocon-navigation-lab/releases/download/v1.0.0/Robocon_Week4_Planners_Student_v2.zip) · Includes the CMU lab, exercises A–C and the optional student case study. Extract it into your Week 1 course folder as shown on page 2.
 
 **Required for everyone — CMU-Planner in Gazebo (pages 1–8)**
 
@@ -40,6 +40,12 @@ Drive the Builder Robot (BR) around a moving box, line up with the ramp and stop
 - **C. PCT-Planner (page 11)** — Compare saved routes with and without a waypoint before the ramp. Check a wider robot and a blocked ramp. Rerunning the PCT search on saved maps is optional.
 
 **Submit one Word report** covering the CMU lab and your chosen exercise. Follow the checklist on page 8. Include your plots, measurements and conclusions, and distinguish your own runs from recorded drives or offline routes.
+
+**Optional student case study (page 12)**
+
+Contributed by **伍晏东**. See how Lazy Theta\* finds a detour, then compare smooth, hybrid and fast trajectories. Use the club’s simplified Python exercise to change the time and smoothness weights from 5:5 to 8:2. Compare travel time and RMS jerk on the same route. This extra activity does not replace A, B or C.
+
+Already have the earlier Week 4 ZIP? To try this example, extract the v2 ZIP with `unzip -n` as shown on page 2. Your existing work will be kept.
 
 Materials for later weeks will be added below in teaching order.
 

@@ -1,0 +1,63 @@
+name: Week 2 - RGB-D goal selection
+description: Submit your group’s lab results and competition-field route through P1, P2 and F.
+title: '[Week 2] '
+labels:
+- Homework
+- Week 2
+- Submitted
+body:
+- type: markdown
+  attributes:
+    value: |-
+      **Week 2 · RGB-D goal selection**
+
+      Complete the title, for example `[Week 2] Group 03`. Submit once per group. For a revision, add a comment to your original issue.
+
+      **This form and its attachments are public.** Use GitHub usernames. Remove student IDs, personal contact details, passwords and private material from files, screenshots and file metadata before uploading. For private work, share a restricted link that only your supervisor can open.
+
+      [Read the assignment](https://github.com/PolyU-FENG-AI-Robotics-Club/robocon-navigation-lab#week-2--learning-materials-and-assignment) · [View Week 2 submissions](https://github.com/PolyU-FENG-AI-Robotics-Club/robocon-navigation-lab/issues?q=is%3Aissue%20label%3A%22Week%202%22)
+- type: input
+  id: group
+  attributes:
+    label: Group or public alias
+    description: Enter the group number. If unassigned, use your GitHub username.
+    placeholder: Group 03
+  validations:
+    required: true
+- type: checkboxes
+  id: progress
+  attributes:
+    label: Work completed
+    description: Tick what you completed. The two stops stand in for box transport. No physical gripper is needed.
+    options:
+    - label: Run experiments A–D and save the results.
+    - label: Convert an image detection and depth into a reachable stop in map coordinates.
+    - label: Drive to the two box stops P1 and P2, then to the cube-flip zone F.
+- type: textarea
+  id: evidence
+  attributes:
+    label: Report, demo or code
+    description: Provide the code or commit link, launch instructions and a Gazebo recording or trajectory plot. Include the planned and measured positions.
+    placeholder: Drag files here or paste links. Check that your supervisor can open them.
+  validations:
+    required: true
+- type: textarea
+  id: results
+  attributes:
+    label: Results and observations
+    description: Summarise experiments A–D and the P1 → P2 → F run. Compare planned and actual stops, errors and any failures.
+    placeholder: Summarise the key result here. You can refer to a plot or table in your report.
+  validations:
+    required: true
+- type: textarea
+  id: contributions
+  attributes:
+    label: Contributions by track
+    description: Describe your contribution. For a group, list each member’s role and contribution using GitHub usernames or roles.
+  validations:
+    required: true
+- type: textarea
+  id: help
+  attributes:
+    label: Questions or blockers
+    description: Optional. What did you try, what went wrong and what help do you need? Remove personal details and secrets from logs.

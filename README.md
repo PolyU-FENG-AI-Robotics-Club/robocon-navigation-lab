@@ -4,11 +4,17 @@ Practice mapping, restarting and driving a simulated robot around an obstacle. T
 
 ## Student downloads
 
+**Submitting homework** · Sign in to GitHub and use the submission link for your week. Weeks 1–3 need one issue per group. Week 4 needs one issue per report. Keep the week in the title and add your group number or GitHub username. Post corrections as a comment on the same issue.
+
+**Public repository** · Anyone can read issues and download attachments. Use a GitHub username in place of a full name. Remove student IDs, contact details, secrets and private metadata before uploading. For private work, share a restricted link that your supervisor can open.
+
 ### Week 1 — Navigation workshop
 
 1. **Start here.** Download the [main course ZIP][main-course-zip] before class and follow the Ubuntu setup below.
 2. [English course slides (PowerPoint)][english-slides] walk through the main lab and the homework.
 3. **After class.** Download the [vision replay ZIP][vision-replay-zip] for the optional ORB-SLAM3 and cuVSLAM homework.
+
+**[Submit Week 1 homework](https://github.com/PolyU-FENG-AI-Robotics-Club/robocon-navigation-lab/issues/new?template=week-1.yml)** · [View Week 1 submissions](https://github.com/PolyU-FENG-AI-Robotics-Club/robocon-navigation-lab/issues?q=is%3Aissue%20label%3A%22Week%201%22)
 
 ### Week 2 — Learning materials and assignment
 
@@ -18,11 +24,15 @@ Practise RGB-D target localisation, A* detouring and updating the stopping point
 - [Pixel navigation add-on v2 (ZIP)](https://github.com/PolyU-FENG-AI-Robotics-Club/robocon-navigation-lab/releases/download/v1.0.0/Robocon_2027_Pixel_Navigation_Lab_Addon_v2.zip). Install this first for the manual pixel exercises and as a prerequisite for rolling vision.
 - [Rolling vision add-on (ZIP)](https://github.com/PolyU-FENG-AI-Robotics-Club/robocon-navigation-lab/releases/download/v1.0.0/Robocon_2027_Rolling_Vision_Lab_Addon.zip). Use this for the moving recognition exercise.
 
+**[Submit Week 2 homework](https://github.com/PolyU-FENG-AI-Robotics-Club/robocon-navigation-lab/issues/new?template=week-2.yml)** · [View Week 2 submissions](https://github.com/PolyU-FENG-AI-Robotics-Club/robocon-navigation-lab/issues?q=is%3Aissue%20label%3A%22Week%202%22)
+
 ### Week 3 — AI and navigation assignment
 
 The AI and software tracks work together to generate P1 from a live detection of Box 1. Reuse the Week 2 field and keep P2 and F fixed. Test two Box 1 positions and submit one demo, the code and a short results table per group.
 
 - [Week 3 assignment brief (Word)](https://github.com/PolyU-FENG-AI-Robotics-Club/robocon-navigation-lab/releases/download/v1.0.0/Robocon_2027_Week_3_AI_and_Navigation_Assignment.docx)
+
+**[Submit Week 3 homework](https://github.com/PolyU-FENG-AI-Robotics-Club/robocon-navigation-lab/issues/new?template=week-3.yml)** · [View Week 3 submissions](https://github.com/PolyU-FENG-AI-Robotics-Club/robocon-navigation-lab/issues?q=is%3Aissue%20label%3A%22Week%203%22)
 
 ### Week 4 — Path planning and dynamic obstacle avoidance
 
@@ -46,6 +56,12 @@ Drive the Builder Robot (BR) around a moving box, line up with the ramp and stop
 Contributed by **伍晏东**. See how Lazy Theta\* finds a detour, then compare smooth, hybrid and fast trajectories. Use the club’s simplified Python exercise to change the time and smoothness weights from 5:5 to 8:2. Compare travel time and RMS jerk on the same route. This extra activity does not replace A, B or C.
 
 Already have the earlier Week 4 ZIP? To try this example, extract the v2 ZIP with `unzip -n` as shown on page 2. Your existing work will be kept.
+
+**[Submit Week 4 homework](https://github.com/PolyU-FENG-AI-Robotics-Club/robocon-navigation-lab/issues/new?template=week-4.yml)** · [View Week 4 submissions](https://github.com/PolyU-FENG-AI-Robotics-Club/robocon-navigation-lab/issues?q=is%3Aissue%20label%3A%22Week%204%22)
+
+**Supervisor review** · [Homework](https://github.com/PolyU-FENG-AI-Robotics-Club/robocon-navigation-lab/issues?q=is%3Aissue%20label%3A%22Homework%22) · [Submitted](https://github.com/PolyU-FENG-AI-Robotics-Club/robocon-navigation-lab/issues?q=is%3Aissue%20label%3A%22Submitted%22) · [Needs Revision](https://github.com/PolyU-FENG-AI-Robotics-Club/robocon-navigation-lab/issues?q=is%3Aissue%20label%3A%22Needs%20Revision%22) · [Needs Help](https://github.com/PolyU-FENG-AI-Robotics-Club/robocon-navigation-lab/issues?q=is%3Aissue%20label%3A%22Needs%20Help%22) · [Reviewed](https://github.com/PolyU-FENG-AI-Robotics-Club/robocon-navigation-lab/issues?q=is%3Aissue%20label%3A%22Reviewed%22) · [Excellent](https://github.com/PolyU-FENG-AI-Robotics-Club/robocon-navigation-lab/issues?q=is%3Aissue%20label%3A%22Excellent%22)
+
+The form adds `Homework`, the week and `Submitted`. Supervisors replace `Submitted` with `Needs Revision` when requesting changes, then restore `Submitted` after a revision arrives. Once checked, replace the status with `Reviewed` and close the issue. Use `Needs Help` or `Excellent` as extra flags when appropriate.
 
 Materials for later weeks will be added below in teaching order.
 

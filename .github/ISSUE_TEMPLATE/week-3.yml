@@ -1,0 +1,63 @@
+name: Week 3 - AI and software integration
+description: Submit one joint AI and software result per group with two Box 1 positions.
+title: '[Week 3] '
+labels:
+- Homework
+- Week 3
+- Submitted
+body:
+- type: markdown
+  attributes:
+    value: |-
+      **Week 3 · AI and software integration**
+
+      Complete the title, for example `[Week 3] Group 03`. Submit once per group. For a revision, add a comment to your original issue.
+
+      **This form and its attachments are public.** Use GitHub usernames. Remove student IDs, personal contact details, passwords and private material from files, screenshots and file metadata before uploading. For private work, share a restricted link that only your supervisor can open.
+
+      [Read the assignment](https://github.com/PolyU-FENG-AI-Robotics-Club/robocon-navigation-lab#week-3--ai-and-navigation-assignment) · [View Week 3 submissions](https://github.com/PolyU-FENG-AI-Robotics-Club/robocon-navigation-lab/issues?q=is%3Aissue%20label%3A%22Week%203%22)
+- type: input
+  id: group
+  attributes:
+    label: Group or public alias
+    description: Enter the group number. If unassigned, use your GitHub username.
+    placeholder: Group 03
+  validations:
+    required: true
+- type: checkboxes
+  id: progress
+  attributes:
+    label: Work completed
+    description: Tick what you completed. Submit one issue for both tracks. The box orientation exercise is optional.
+    options:
+    - label: Use a live Box 1 detection and aligned depth to update P1 while BR is moving.
+    - label: Drive P1 → P2 → F twice with the same code. Move Box 1 and keep P2 and F fixed.
+    - label: Record the estimated box position, planned P1 and stopping error in both runs.
+- type: textarea
+  id: evidence
+  attributes:
+    label: Report, demo or code
+    description: Attach or link one short demo, the code or repository, launch commands and a two-row results table. Include box estimates, planned P1 and stopping errors.
+    placeholder: Drag files here or paste links. Check that your supervisor can open them.
+  validations:
+    required: true
+- type: textarea
+  id: results
+  attributes:
+    label: Results and observations
+    description: How did P1 change when Box 1 moved? State whether BR visited P1, P2 and F in order in each run.
+    placeholder: Summarise the key result here. You can refer to a plot or table in your report.
+  validations:
+    required: true
+- type: textarea
+  id: contributions
+  attributes:
+    label: Contributions by track
+    description: Briefly describe who did what. Use GitHub usernames or roles. Include both AI and software contributions.
+  validations:
+    required: true
+- type: textarea
+  id: help
+  attributes:
+    label: Questions or blockers
+    description: Optional. What did you try, what went wrong and what help do you need? Remove personal details and secrets from logs.

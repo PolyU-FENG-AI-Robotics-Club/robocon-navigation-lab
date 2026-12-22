@@ -1,0 +1,63 @@
+name: Week 1 - Mapping and BR navigation
+description: Submit your group’s field model, mapping and navigation demo, and test results.
+title: '[Week 1] '
+labels:
+- Homework
+- Week 1
+- Submitted
+body:
+- type: markdown
+  attributes:
+    value: |-
+      **Week 1 · Mapping and BR navigation**
+
+      Complete the title, for example `[Week 1] Group 03`. Submit once per group. For a revision, add a comment to your original issue.
+
+      **This form and its attachments are public.** Use GitHub usernames. Remove student IDs, personal contact details, passwords and private material from files, screenshots and file metadata before uploading. For private work, share a restricted link that only your supervisor can open.
+
+      [Read the assignment](https://github.com/PolyU-FENG-AI-Robotics-Club/robocon-navigation-lab#week-1--navigation-workshop) · [View Week 1 submissions](https://github.com/PolyU-FENG-AI-Robotics-Club/robocon-navigation-lab/issues?q=is%3Aissue%20label%3A%22Week%201%22)
+- type: input
+  id: group
+  attributes:
+    label: Group or public alias
+    description: Enter the group number. If unassigned, use your GitHub username.
+    placeholder: Group 03
+  validations:
+    required: true
+- type: checkboxes
+  id: progress
+  attributes:
+    label: Work completed
+    description: Tick what you completed. The vision replay is optional.
+    options:
+    - label: Build the competition field and BR model. Record the sensors, rules and code version.
+    - label: Map the field, restart and relocalise with ICP.
+    - label: Demonstrate the handover and both tower visits in order. Leave out the ball task.
+- type: textarea
+  id: evidence
+  attributes:
+    label: Report, demo or code
+    description: Link your field and BR models, sensor configuration, code version, map, stop list and English demo. Include the rule version and steps to run the route.
+    placeholder: Drag files here or paste links. Check that your supervisor can open them.
+  validations:
+    required: true
+- type: textarea
+  id: results
+  attributes:
+    label: Results and observations
+    description: Give the stop order, headings, waits, position errors and total time. Note any failed attempt and what changed.
+    placeholder: Summarise the key result here. You can refer to a plot or table in your report.
+  validations:
+    required: true
+- type: textarea
+  id: contributions
+  attributes:
+    label: Contributions by track
+    description: Describe your contribution. For a group, list each member’s role and contribution using GitHub usernames or roles.
+  validations:
+    required: true
+- type: textarea
+  id: help
+  attributes:
+    label: Questions or blockers
+    description: Optional. What did you try, what went wrong and what help do you need? Remove personal details and secrets from logs.

@@ -4,7 +4,9 @@ Practice mapping, restarting and driving a simulated robot around an obstacle. T
 
 ## Student downloads
 
-**Submitting homework** · Sign in to GitHub and use the submission link for your week. Weeks 1–3 need one issue per group. Week 4 needs one issue per report. Keep the week in the title and add your group number or GitHub username. Post corrections as a comment on the same issue.
+**Submitting homework** · Sign in to GitHub and click **Submit** for your week. Add your group number or GitHub username to the title. Write a sentence or two about your progress so far. You can upload files under **Attachments** or paste a link in **Progress**.
+
+Use one issue per group for Weeks 1–3 and one per report for Week 4. If your work is still in progress, submit what you have and add updates in a comment on the same issue.
 
 **Public repository** · Anyone can read issues and download attachments. Use a GitHub username in place of a full name. Remove student IDs, contact details, secrets and private metadata before uploading. For private work, share a restricted link that your supervisor can open.
 

@@ -1,5 +1,5 @@
 name: Week 4 - Dynamic avoidance and L1
-description: Submit one Word report for the CMU lab and one exercise from A, B or C.
+description: Share your progress so far. You can attach files or include a link.
 title: '[Week 4] '
 labels:
 - Homework
@@ -11,64 +11,23 @@ body:
     value: |-
       **Week 4 · Dynamic avoidance and L1**
 
-      Complete the title, for example `[Week 4] Group 03 - your GitHub username`. Submit once per report. Use your GitHub username if you do not have a group. For a revision, add a comment to your original issue.
+      Add your group number or GitHub username to the title, e.g. `[Week 4] Group 03`. Use one issue per report. Add updates in the comments.
 
-      **This form and its attachments are public.** Use GitHub usernames. Remove student IDs, personal contact details, passwords and private material from files, screenshots and file metadata before uploading. For private work, share a restricted link that only your supervisor can open.
+      **Issues and attachments are public.** Remove student IDs and contact details. For private files, share a link restricted to your supervisor.
 
       [Read the assignment](https://github.com/PolyU-FENG-AI-Robotics-Club/robocon-navigation-lab#week-4--path-planning-and-dynamic-obstacle-avoidance) · [View Week 4 submissions](https://github.com/PolyU-FENG-AI-Robotics-Club/robocon-navigation-lab/issues?q=is%3Aissue%20label%3A%22Week%204%22)
-- type: input
-  id: group
-  attributes:
-    label: Group or public alias
-    description: Enter the group number. If unassigned, use your GitHub username.
-    placeholder: Group 03
-  validations:
-    required: true
-- type: checkboxes
+- type: textarea
   id: progress
   attributes:
-    label: Work completed
-    description: Tick what you completed. The student trajectory case study on page 12 is optional. Choose A, B or C below even if you try it.
-    options:
-    - label: Run the empty lane, then both moving-box directions at matching limits.
-    - label: Save both baseline tracks. Repeat the left case with the ramp limit at 0.80 m/s and the near-box limit at 0.35 m/s.
-    - label: Include one additional exercise from A, B or C in your Word report.
-- type: dropdown
-  id: exercise
-  attributes:
-    label: Additional exercise
-    description: Choose the exercise covered in this report.
-    options:
-    - A. A* and Dijkstra on a static grid
-    - B. SCAN-Planner and CMU recordings
-    - C. PCT-Planner on saved maps
+    label: Progress
+    description: What have you done so far? A sentence or two is enough. Partial progress is welcome.
+    placeholder: You can also include a link or ask a question here.
   validations:
     required: true
-- type: textarea
-  id: evidence
+- type: upload
+  id: attachments
   attributes:
-    label: Report, demo or code
-    description: Attach one public-safe Word report or paste a link your supervisor can access. Follow page 8 for the run IDs, speed limits, verdicts, plots and measurements. Identify recorded or offline results.
-    placeholder: Drag files here or paste links. Check that your supervisor can open them.
+    label: Attachments
+    description: Drag files here or click to upload a report, screenshot, short video or ZIP file.
   validations:
-    required: true
-- type: textarea
-  id: results
-  attributes:
-    label: Results and observations
-    description: What changed at the higher speed? Compare time, stopping error, minimum box gap and ramp margin. Add a conclusion for the selected exercise.
-    placeholder: Summarise the key result here. You can refer to a plot or table in your report.
-  validations:
-    required: true
-- type: textarea
-  id: contributions
-  attributes:
-    label: Contributions by track
-    description: Describe your contribution. For a group, list each member’s role and contribution using GitHub usernames or roles.
-  validations:
-    required: true
-- type: textarea
-  id: help
-  attributes:
-    label: Questions or blockers
-    description: Optional. What did you try, what went wrong and what help do you need? Remove personal details and secrets from logs.
+    required: false

@@ -24,6 +24,23 @@ The AI and software tracks work together to generate P1 from a live detection of
 
 - [Week 3 assignment brief (Word)](https://github.com/PolyU-FENG-AI-Robotics-Club/robocon-navigation-lab/releases/download/v1.0.0/Robocon_2027_Week_3_AI_and_Navigation_Assignment.docx)
 
+### Week 4 — Path planning and dynamic obstacle avoidance
+
+- [Week 4 English assignment and lab guide (Word)](https://github.com/PolyU-FENG-AI-Robotics-Club/robocon-navigation-lab/releases/download/v1.0.0/Robocon_Week4_Planning_Assignment_EN.docx)
+- [Week 4 student code and practice data (ZIP)](https://github.com/PolyU-FENG-AI-Robotics-Club/robocon-navigation-lab/releases/download/v1.0.0/Robocon_Week4_Planners_Student.zip) · Includes the CMU lab and all three exercises. Extract it into your Week 1 course folder as shown on page 2.
+
+**Required for everyone — CMU-Planner in Gazebo (pages 1–8)**
+
+Drive the Builder Robot (BR) around a moving box, line up with the ramp and stop at the L1 target. Run the empty lane first. Then run both box directions at the same speed settings and plot the two tracks together. Repeat the left-hand case with the ramp speed raised from 0.65 to 0.80 m/s. Keep the near-box limit at 0.35 m/s. Compare travel time, stopping error, box clearance and ramp margin.
+
+**Choose ONE additional exercise (pages 9–11)**
+
+- **A. A* and Dijkstra (page 9)** — Move the box on a static grid. Compare route lengths and the number of cells each search checks.
+- **B. SCAN-Planner (page 10)** — Analyse recorded SCAN and CMU drives. Check how the clearance verdict changes when the required gap increases from 0 to 10 cm.
+- **C. PCT-Planner (page 11)** — Compare saved routes with and without a waypoint before the ramp. Check a wider robot and a blocked ramp. Rerunning the PCT search on saved maps is optional.
+
+**Submit one Word report** covering the CMU lab and your chosen exercise. Follow the checklist on page 8. Include your plots, measurements and conclusions, and distinguish your own runs from recorded drives or offline routes.
+
 Materials for later weeks will be added below in teaching order.
 
 [main-course-zip]: https://github.com/PolyU-FENG-AI-Robotics-Club/robocon-navigation-lab/releases/download/v1.0.0/Robocon_Navigation_Lab_Student_Files.zip

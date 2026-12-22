@@ -35,7 +35,7 @@ Drive the Builder Robot (BR) around a moving box, line up with the ramp and stop
 
 **Choose ONE additional exercise (pages 9–11)**
 
-- **A. A* and Dijkstra (page 9)** — Move the box on a static grid. Compare route lengths and the number of cells each search checks.
+- **A. A\* and Dijkstra (page 9)** — Move the box on a static grid. Compare route lengths and the number of cells each search checks.
 - **B. SCAN-Planner (page 10)** — Analyse recorded SCAN and CMU drives. Check how the clearance verdict changes when the required gap increases from 0 to 10 cm.
 - **C. PCT-Planner (page 11)** — Compare saved routes with and without a waypoint before the ramp. Check a wider robot and a blocked ramp. Rerunning the PCT search on saved maps is optional.
 
